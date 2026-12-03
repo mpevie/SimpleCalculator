@@ -35,27 +35,29 @@
             Result = new Label();
             label1 = new Label();
             label2 = new Label();
+            Multiply = new Button();
+            Divide = new Button();
             SuspendLayout();
             // 
             // txtB
             // 
-            txtB.Location = new Point(72, 179);
+            txtB.Location = new Point(63, 234);
             txtB.Name = "txtB";
             txtB.Size = new Size(125, 27);
             txtB.TabIndex = 0;
             // 
             // txtA
             // 
-            txtA.Location = new Point(72, 248);
+            txtA.Location = new Point(63, 173);
             txtA.Name = "txtA";
             txtA.Size = new Size(122, 27);
             txtA.TabIndex = 1;
             // 
             // Add
             // 
-            Add.Location = new Point(89, 366);
+            Add.Location = new Point(72, 369);
             Add.Name = "Add";
-            Add.Size = new Size(76, 47);
+            Add.Size = new Size(73, 44);
             Add.TabIndex = 2;
             Add.Text = "Add";
             Add.UseVisualStyleBackColor = true;
@@ -97,11 +99,33 @@
             label2.TabIndex = 6;
             label2.Text = "Let's do Math!";
             // 
+            // Multiply
+            // 
+            Multiply.Location = new Point(320, 369);
+            Multiply.Name = "Multiply";
+            Multiply.Size = new Size(109, 44);
+            Multiply.TabIndex = 7;
+            Multiply.Text = "Multiply";
+            Multiply.UseVisualStyleBackColor = true;
+            Multiply.Click += Multiply_Click;
+            // 
+            // Divide
+            // 
+            Divide.Location = new Point(466, 369);
+            Divide.Name = "Divide";
+            Divide.Size = new Size(108, 44);
+            Divide.TabIndex = 8;
+            Divide.Text = "Divide";
+            Divide.UseVisualStyleBackColor = true;
+            Divide.Click += Divide_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(Divide);
+            Controls.Add(Multiply);
             Controls.Add(label2);
             Controls.Add(label1);
             Controls.Add(Result);
@@ -124,5 +148,7 @@
         private Label Result;
         private Label label1;
         private Label label2;
+        private Button Multiply;
+        private Button Divide;
     }
 }
